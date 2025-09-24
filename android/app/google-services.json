@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "213696461008",
+    "project_id": "secab-efe06",
+    "storage_bucket": "secab-efe06.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:213696461008:android:a2c42dbefd89f4559806d5",
+        "android_client_info": {
+          "package_name": "secab.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1einGFYX0-BnQQYmyhG-v4B1S-3pOWpE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

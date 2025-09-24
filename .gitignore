@@ -1,0 +1,173 @@
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
+.packages
+build/
+
+# Android related
+**/android/**/gradle-wrapper.jar
+**/android/.gradle
+**/android/captures/
+**/android/gradlew
+**/android/gradlew.bat
+**/android/local.properties
+**/android/**/GeneratedPluginRegistrant.java
+**/android/app/src/main/gen/
+**/android/app/src/debug/gen/
+**/android/app/build.gradle
+**/android/app/gradle/
+**/android/gradle/
+**/android/gradle.properties
+**/android/**/androidTest/**
+**/android/**/test/**
+**/android/app/src/main/res/drawable-*/icon.png
+**/android/app/src/main/res/drawable-*/launcher_icon.png
+
+# iOS/XCode related
+**/ios/**/*.mode1v3
+**/ios/**/*.mode2v3
+**/ios/**/*.moved-aside
+**/ios/**/*.pbxuser
+**/ios/**/*.perspectivev3
+**/ios/**/*sync/
+**/ios/**/.sconsign.dblite
+**/ios/**/.tags*
+**/ios/**/.vagrant/
+**/ios/**/DerivedData/
+**/ios/**/Icon?
+**/ios/**/Pods/
+**/ios/**/.symlinks/
+**/ios/**/profile
+**/ios/**/xcuserdata
+**/ios/.generated/
+**/ios/Flutter/App.framework
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/app.flx
+**/ios/Flutter/app.zip
+**/ios/Flutter/flutter_assets/
+**/ios/Flutter/flutter_export_environment.sh
+
+# Exceptions to above rules.
+!**/ios/**/default.mode1v3
+!**/ios/**/default.mode2v3
+!**/ios/**/default.pbxuser
+!**/ios/**/default.perspectivev3
+
+# macOS
+**/macos/**/*.mode1v3
+**/macos/**/*.mode2v3
+**/macos/**/*.moved-aside
+**/macos/**/*.pbxuser
+**/macos/**/*.perspectivev3
+**/macos/**/*sync/
+**/macos/**/.sconsign.dblite
+**/macos/**/.tags*
+**/macos/**/.vagrant/
+**/macos/**/DerivedData/
+**/macos/**/Icon?
+**/macos/**/Pods/
+**/macos/**/.symlinks/
+**/macos/**/profile
+**/macos/**/xcuserdata
+**/macos/.generated/
+**/macos/Flutter/App.framework
+**/macos/Flutter/Flutter.framework
+**/macos/Flutter/Flutter.podspec
+**/macos/Flutter/Generated.xcconfig
+**/macos/Flutter/app.flx
+**/macos/Flutter/app.zip
+**/macos/Flutter/flutter_assets/
+**/macos/Flutter/flutter_export_environment.sh
+
+# Windows
+**/windows/**/*.filters
+**/windows/**/*.opensdf
+**/windows/**/*.sdf
+**/windows/**/*.sln
+**/windows/**/*.suo
+**/windows/**/*.vcxproj
+**/windows/**/*.vcxproj.filters
+**/windows/**/Debug/
+**/windows/**/Release/
+**/windows/**/x64/
+
+# Linux
+**/linux/**/*.filters
+**/linux/**/*.opensdf
+**/linux/**/*.sdf
+**/linux/**/*.sln
+**/linux/**/*.suo
+**/linux/**/*.vcxproj
+**/linux/**/*.vcxproj.filters
+**/linux/**/Debug/
+**/linux/**/Release/
+**/linux/**/x64/
+
+# Web
+**/web/index.html
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Exceptions to above rules.
+!**/ios/**/default.mode1v3
+!**/ios/**/default.mode2v3
+!**/ios/**/default.pbxuser
+!**/ios/**/default.perspectivev3
+!**/macos/**/default.mode1v3
+!**/macos/**/default.mode2v3
+!**/macos/**/default.pbxuser
+!**/macos/**/default.perspectivev3
+
+# VS Code
+.vscode/
+
+# IntelliJ
+.idea/
+
+# Local History for Visual Studio Code
+.history/
+
+# Built Value and Freezed
+**/*.g.dart
+
+# Mockito
+**/*.mocks.dart
+
+# Hive
+**/*.hive.dart
+
+# Freezed
+**/*.freezed.dart
+
+# Json Serializable
+**/*.g.dart
+
+# Localization
+**/*.arb
+**/l10n/
+
+# Test related
+coverage/
+
+# Others
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# Directory for the built binaries
+build/
+
+# Temporary folders
+tmp/
+temp/
